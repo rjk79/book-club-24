@@ -19,7 +19,7 @@ function Home(props) {
             Bookworm.ai
             <BookHeart size={48} />
           </div>
-          <div className="font-medium text-white">Review and discover books with AI</div>
+          <div className="font-medium text-white">Write reviews and discover books with AI</div>
           <Button onClick={() => router.push('/sign-in')} variant="default">
             Get Started
           </Button>
