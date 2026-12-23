@@ -137,7 +137,9 @@ function Home(props) {
       <CardDescription>Author</CardDescription>
     </CardHeader> */}
           <CardContent className="pb-2">
-            <img src={book.imageUrl} />
+            <div className="w-full h-64 overflow-hidden">
+              <img src={book.imageUrl} className="h-full w-full object-cover" />
+            </div>
           </CardContent>
 
           <CardContent className="pb-2 italic">{book.notes ? `"${book.notes}"` : null}</CardContent>
@@ -248,8 +250,8 @@ function Home(props) {
       ) : null}
       <div className="capitalize text-2xl font-bold">All Books</div>
 
-      <div className="items-start flex flex-col gap-4 sticky top-0 bg-white z-10 py-4 w-full">
-        <div className="flex gap-4 w-full items-center ">
+      <div className="sticky top-0 z-10 flex w-full items-center gap-4 bg-white py-4">
+        <div className="flex shrink-0 items-center gap-4">
           <Select onValueChange={setOrderBy}>
             <SelectTrigger className="w-40">
               <SelectValue placeholder="Sort" />
@@ -279,7 +281,7 @@ function Home(props) {
             </SelectContent>
           </Select>
         </div>
-        <div className="text-sm">
+        <div className="shrink-0 text-sm">
           Total Results: {booksResult.data ? booksResult.data.books.length : null}
         </div>
       </div>

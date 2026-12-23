@@ -19,13 +19,27 @@ function Home(props) {
             Bookworm.ai
             <BookHeart size={48} />
           </div>
-          <div className="font-medium text-white">Review and find books with AI</div>
+          <div className="font-medium text-white">Review and discover books with AI</div>
           <Button onClick={() => router.push('/sign-in')} variant="default">
             Get Started
           </Button>
         </div>
-        <div className="sm:w-1/2 shadow-lg rounded-lg overflow-hidden">
-          <img src="/books.jpg" className="h-full w-full object-cover" alt="logo" />
+        <div className="sm:w-1/2 overflow-hidden rounded-lg border border-slate-200 bg-white shadow-lg">
+          <div className="flex h-11 items-center gap-3 border-b border-slate-200 bg-slate-50 px-3">
+            <div className="flex shrink-0 items-center gap-1.5" aria-hidden="true">
+              <span className="h-2.5 w-2.5 rounded-full bg-rose-400" />
+              <span className="h-2.5 w-2.5 rounded-full bg-amber-300" />
+              <span className="h-2.5 w-2.5 rounded-full bg-emerald-400" />
+            </div>
+            <div className="mx-auto w-3/5 rounded-md border border-slate-200 bg-white px-3 py-1 text-center text-xs text-slate-500">
+              bookworm-ai.vercel.app/books
+            </div>
+          </div>
+          <img
+            src="/book-club-preview.png"
+            className="block h-auto w-full"
+            alt="Preview of the Bookworm.ai book list, with sorting, rating filters, book covers, and ratings"
+          />
         </div>
       </div>
     </div>
